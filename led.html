@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>SOFYAN LABS</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+            integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <!-- import font-awesome -->
+    </head>
+    <body>
+        <div class="layouts">
+            <section class="topbar">
+                <h3>SOFYANLABS</h3>
+            </section>
+            <section class="page-title">
+                <h3>LED CONTROL</h3>
+            </section>
+            <section class="leds">
+                <div class="led">
+                    <img
+                        id="ledDapurImage"
+                        src="assets/led-off.png"
+                        class="led-image"
+                    />
+                    <p class="led-location-text">DAPUR</p>
+                    <button
+                        id="ledDapur"
+                        onclick="setDapurLed()"
+                        type="submit"
+                        class="led-submit"
+                    >
+                        NYALAKAN
+                    </button>
+                </div>
+                <div class="led">
+                    <img
+                        id="ledTamuImage"
+                        src="assets/led-off.png"
+                        class="led-image"
+                    />
+                    <p class="led-location-text">RUANG TAMU</p>
+                    <button
+                        id="ledTamu"
+                        onclick="setTamuLed()"
+                        type="submit"
+                        class="led-submit"
+                    >
+                        NYALAKAN
+                    </button>
+                </div>
+                <div class="led">
+                    <img
+                        id="ledMakanImage"
+                        src="assets/led-off.png"
+                        class="led-image"
+                    />
+                    <p class="led-location-text">RUANG MAKAN</p>
+                    <button
+                        id="ledMakan"
+                        onclick="setMakanLed()"
+                        type="submit"
+                        class="led-submit"
+                    >
+                        NYALAKAN
+                    </button>
+                </div>
+                <div class="led">
+                    <img
+                        id="ledToiletImage"
+                        src="assets/led-off.png"
+                        class="led-image"
+                    />
+                    <p class="led-location-text">TOILET</p>
+                    <button
+                        id="ledToilet"
+                        onclick="setToiletLed()"
+                        type="submit"
+                        class="led-submit"
+                    >
+                        NYALAKAN
+                    </button>
+                </div>
+            </section>
+
+            <!-- bottombar -->
+            <section class="bottombar">
+                <ul>
+                    <li>
+                        <a href="/"><i class="fa-solid fa-home"></i></a>
+                    </li>
+                    <li>
+                        <a href="led.html"
+                            ><i class="fa-solid fa-lightbulb"></i
+                        ></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fa-solid fa-fan"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fa-solid fa-user"></i></a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
