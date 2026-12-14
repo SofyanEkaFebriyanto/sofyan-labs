@@ -23,9 +23,9 @@
 
             <section class="items">
                 <div class="item">
-                    <img src="assets/led-on.png" class="item-image" />
+                    <img src="assets/led-on.png" class="item-image" alt="" />
                     <button
-                        type="submit"
+                        type="button"
                         class="item-submit"
                         onclick="location.href = 'led.html'"
                     >
@@ -33,14 +33,14 @@
                     </button>
                 </div>
                 <div class="item">
-                    <img src="assets/fan.png" class="item-image" />
-                    <button type="submit" class="item-submit">
+                    <img src="assets/fan.png" class="item-image" alt="" />
+                    <button type="button" class="item-submit" disabled title="Belum tersedia">
                         FAN CONTROL
                     </button>
                 </div>
                 <div class="item">
-                    <img src="assets/wip.png" class="item-image" />
-                    <button type="submit" class="item-submit">ONGOING</button>
+                    <img src="assets/wip.png" class="item-image" alt="" />
+                    <button type="button" class="item-submit" disabled title="Belum tersedia">ONGOING</button>
                 </div>
             </section>
 
@@ -54,10 +54,10 @@
                         <a href="led.html"><i class="fa-solid fa-lightbulb"></i></a>
                     </li>
                     <li>
-                        <a href="#"><i class="fa-solid fa-fan"></i></a>
+                        <span class="nav-disabled" aria-disabled="true" title="Belum tersedia"><i class="fa-solid fa-fan" aria-hidden="true"></i></span>
                     </li>
                     <li>
-                        <a href="#"><i class="fa-solid fa-user"></i></a>
+                        <span class="nav-disabled" aria-disabled="true" title="Belum tersedia"><i class="fa-solid fa-user" aria-hidden="true"></i></span>
                     </li>
                 </ul>
             </section>

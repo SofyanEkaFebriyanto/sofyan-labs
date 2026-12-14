@@ -133,3 +133,13 @@ html {
     scale: 120%;
     transition: all 0.3s ease-in-out;
 }
+
+.nav-disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.item-submit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
